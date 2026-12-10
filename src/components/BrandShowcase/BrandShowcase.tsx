@@ -1,11 +1,11 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import Link from 'next/link';
-import { ArrowRight, Cpu } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { SectionHeader } from '@/components/SectionHeader/SectionHeader';
 import { ActionButton } from '@/components/ActionButton/ActionButton';
 import { CarBrandLogo } from '@/components/CarBrandLogo/CarBrandLogo';
+import { CountryFlag } from '@/components/CountryFlag/CountryFlag';
 import { useTranslation } from '@/context/LanguageContext';
 import styles from './BrandShowcase.module.css';
 
@@ -55,15 +55,6 @@ export function BrandShowcase({
           }
         />
 
-        <div className={styles.logoStrip} aria-label={t('brands.title')}>
-          {brands.map((brand) => (
-            <Link key={brand.id} href={`/brands#${brand.slug}`} className={styles.logoStripItem}>
-              <CarBrandLogo brandId={brand.id} size={38} />
-              <span className={styles.logoStripName}>{brand.name}</span>
-            </Link>
-          ))}
-        </div>
-
         {filterable && (
           <div className={styles.filterRow} role="tablist" aria-label={t('brands.title')}>
             {origins.map((origin) => {
@@ -77,7 +68,11 @@ export function BrandShowcase({
                   onClick={() => setSelectedOrigin(origin)}
                   className={`${styles.filterPill} ${isActive ? styles.filterPillActive : ''}`}
                 >
-                  {origin === 'ALL' ? t('brands.filterAll') : origin}
+                  {origin === 'ALL' ? (
+                    t('brands.filterAll')
+                  ) : (
+                    <CountryFlag code={origin} className={styles.filterFlag} />
+                  )}
                 </button>
               );
             })}
@@ -90,22 +85,14 @@ export function BrandShowcase({
               <div className={styles.cardTop}>
                 <div>
                   <span className={styles.originBadge}>
-                    {brand.originCode} &bull; {brand.country}
+                    <CountryFlag code={brand.originCode} /> {brand.country}
                   </span>
                   <h3 className={styles.brandName}>{brand.name}</h3>
                 </div>
                 <CarBrandLogo brandId={brand.id} size={48} className={styles.brandLogo} />
               </div>
 
-              <p className={styles.specialty}>{brand.specialty}</p>
-
               <div className={styles.metaBlock}>
-                <div className={styles.diagnosticRow}>
-                  <Cpu size={15} className={styles.metaIcon} aria-hidden="true" />
-                  <span className={styles.metaLabel}>{t('brands.diagnosticsLabel')}:</span>
-                  <span className={styles.metaValue}>{brand.diagnosticSystem}</span>
-                </div>
-
                 <div className={styles.modelsWrap}>
                   {brand.models.slice(0, compact ? 4 : 6).map((model) => (
                     <span key={model} className={styles.modelChip}>
