@@ -5,7 +5,6 @@ import { MessageCircle, Phone } from 'lucide-react';
 import { Hero } from '@/components/Hero/Hero';
 import { BrandShowcase } from '@/components/BrandShowcase/BrandShowcase';
 import { ServicesSection } from '@/components/ServicesSection/ServicesSection';
-import { AtelierPillars } from '@/components/AtelierPillars/AtelierPillars';
 import { ActionButton } from '@/components/ActionButton/ActionButton';
 import { RatingBadge } from '@/components/RatingBadge/RatingBadge';
 import { useTranslation } from '@/context/LanguageContext';
@@ -23,7 +22,6 @@ export function HomePage() {
       <Hero />
       <BrandShowcase compact />
       <ServicesSection compact />
-      <AtelierPillars showCta />
 
       <section className={styles.conciergeBanner}>
         <div className="container">

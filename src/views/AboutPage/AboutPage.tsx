@@ -3,7 +3,6 @@
 import React from 'react';
 import Image from 'next/image';
 import { SectionHeader } from '@/components/SectionHeader/SectionHeader';
-import { AtelierPillars } from '@/components/AtelierPillars/AtelierPillars';
 import { useTranslation } from '@/context/LanguageContext';
 import { companyData } from '@/data/date';
 import styles from './AboutPage.module.css';
@@ -45,8 +44,6 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-
-      <AtelierPillars showSteps />
     </div>
   );
 }
