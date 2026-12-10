@@ -1,0 +1,43 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  transition: var(--transition-theme);
+}
+
+.icon {
+  margin-left: 0.3rem;
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.pill {
+  padding: 0.26rem 0.52rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  transition:
+    background-color 0.22s var(--ease-luxury),
+    color 0.22s var(--ease-luxury);
+}
+
+.pill:hover:not(.active) {
+  color: var(--text-primary);
+}
+
+.active {
+  background: var(--gold-gradient);
+  color: #0a0a0a;
+}

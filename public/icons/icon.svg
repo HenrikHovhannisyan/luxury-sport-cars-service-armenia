@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="obsidianBg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19191d" />
+      <stop offset="55%" stop-color="#0b0b0d" />
+      <stop offset="100%" stop-color="#050506" />
+    </linearGradient>
+    <linearGradient id="goldMetallic" x1="90" y1="60" x2="420" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E299" />
+      <stop offset="35%" stop-color="#D4AF37" />
+      <stop offset="70%" stop-color="#B88E20" />
+      <stop offset="100%" stop-color="#E8C663" />
+    </linearGradient>
+    <linearGradient id="chromeSilver" x1="110" y1="150" x2="402" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#D6D9DF" />
+      <stop offset="100%" stop-color="#90949D" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Tile Base for PWA Maskable Icon -->
+  <rect width="512" height="512" rx="108" fill="#0A0A0A" />
+
+  <!-- Outer Shield -->
+  <path
+    d="M256 44 L428 100 V248 C428 349 356 426 256 468 C156 426 84 349 84 248 V100 L256 44 Z"
+    fill="url(#obsidianBg)"
+    stroke="url(#goldMetallic)"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Shield Rim -->
+  <path
+    d="M256 66 L406 115 V246 C406 334 344 402 256 442 C168 402 106 334 106 246 V115 L256 66 Z"
+    stroke="url(#goldMetallic)"
+    stroke-opacity="0.45"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Sleek Supercar Silhouette -->
+  <path
+    d="M126 196 C158 188 190 162 246 154 C296 147 336 164 366 184 C378 192 386 195 390 198 C374 201 356 198 338 190 C308 175 274 166 238 170 C196 175 162 195 126 196 Z"
+    fill="url(#chromeSilver)"
+  />
+  <path
+    d="M150 206 H362"
+    stroke="url(#goldMetallic)"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-opacity="0.85"
+  />
+
+  <!-- LS Emblem Monogram -->
+  <path
+    d="M168 232 H198 V332 H250 V356 H168 V232 Z"
+    fill="url(#goldMetallic)"
+  />
+  <path
+    d="M338 258 C338 242 323 230 299 230 C274 230 258 244 258 264 C258 286 277 294 298 300 C316 305 322 311 322 320 C322 330 313 336 299 336 C284 336 274 328 271 317 L247 325 C253 345 271 358 299 358 C328 358 348 343 348 318 C348 294 330 285 306 278 C290 273 284 269 284 261 C284 254 290 250 300 250 C311 250 316 255 318 263 L338 258 Z"
+    fill="url(#goldMetallic)"
+  />
+
+  <!-- Bottom Crown / Wing Accent -->
+  <path
+    d="M214 388 L256 406 L298 388"
+    stroke="url(#chromeSilver)"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

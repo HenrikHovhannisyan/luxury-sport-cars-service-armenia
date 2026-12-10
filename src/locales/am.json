@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "homeTitle": "Luxury & Sport Cars Service Armenia | Էլիտար ավտոսերվիս Երևանում",
+    "homeDescription": "Պրեմիում դասի և սուպերքարերի մասնագիտացված սպասարկում, OEM ախտորոշում և դետեյլինգ Երևանում՝ Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, Porsche:",
+    "servicesTitle": "Ծառայություններ | Luxury & Sport Cars Service Armenia",
+    "servicesDescription": "Գործարանային OEM ախտորոշում, V8/V10/V12 շարժիչների սպասարկում, կարբոն-կերամիկական արգելակներ և բարդ էլեկտրոնիկա Հայաստանում:",
+    "brandsTitle": "Սպասարկվող մակնիշներ | Luxury & Sport Cars Service Armenia",
+    "brandsDescription": "Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, Porsche, McLaren և Mercedes-AMG մակնիշների դիլերական մակարդակի սպասարկում:",
+    "aboutTitle": "Ատելյեի մասին | Luxury & Sport Cars Service Armenia",
+    "aboutDescription": "Ինժեներական մշակույթ, ստերիլ կլիմա-բոքսեր և եվրոպական չափանիշներով հավաստագրված մասնագետներ Երևանում:",
+    "contactTitle": "Կապ և գրանցում | Luxury & Sport Cars Service Armenia",
+    "contactDescription": "Անհատական գրանցում, VIP կոնսիերժ ծառայություն, հասցե և 24/7 կապ Երևանի մասնավոր տեխնոկենտրոնի հետ:"
+  },
+  "nav": {
+    "home": "Գլխավոր",
+    "services": "Ծառայություններ",
+    "brands": "Մակնիշներ",
+    "about": "Մեր մասին",
+    "contact": "Կապ",
+    "openMenu": "Բացել մենյուն",
+    "closeMenu": "Փակել մենյուն"
+  },
+  "theme": {
+    "switchToLight": "Անցնել լուսավոր թեմային",
+    "switchToDark": "Անցնել մուգ թեմային",
+    "dark": "Մուգ",
+    "light": "Լուսավոր"
+  },
+  "language": {
+    "label": "Լեզու",
+    "am": "Հայ",
+    "ru": "Рус",
+    "en": "Eng"
+  },
+  "hero": {
+    "badge": "Երևան • Մասնավոր սուպերքար տեխնոկենտրոն",
+    "titleTop": "Ինժեներական ճշգրտություն",
+    "titleGold": "լեգենդար ավտոմեքենաների համար",
+    "subtitle": "Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin և Porsche մակնիշների գործարանային OEM ախտորոշում, բարդ վերանորոգում և VIP կոնսիերժ սպասարկում Հայաստանում։",
+    "primaryCta": "Գրանցվել սպասարկման",
+    "secondaryCta": "Դիտել ծառայությունները",
+    "conciergeNote": "Փակ էվակուատոր 24/7 • Գործարանային երաշխիք",
+    "scrollHint": "Ուսումնասիրել ատելյեն"
+  },
+  "catalog": {
+    "metrics": [
+      { "id": "experience", "value": "10+", "label": "Տարի սուպերքարերի հետ աշխատանք" },
+      { "id": "bays", "value": "8", "label": "Փակ կլիմա-բոքսեր" },
+      { "id": "oem", "value": "100%", "label": "Բնօրինակ OEM սարքավորում" },
+      { "id": "privacy", "value": "24/7", "label": "Պահպանվող փակ տարածք" }
+    ],
+    "brands": [
+      {
+        "id": "rolls-royce",
+        "slug": "rolls-royce",
+        "name": "Rolls-Royce",
+        "originCode": "UK",
+        "country": "Միացյալ Թագավորություն",
+        "diagnosticSystem": "ISPI Next / ISTA-D Factory Level",
+        "models": ["Phantom VIII", "Ghost", "Cullinan", "Spectre", "Wraith", "Dawn"],
+        "specialty": "Magic Carpet օդային կախոցի կալիբրացիա, V12-ի սպասարկում, Spectre-ի բարձրավոլտ համակարգեր և Starlight սրահի նուրբ աշխատանք։"
+      },
+      {
+        "id": "ferrari",
+        "slug": "ferrari",
+        "name": "Ferrari",
+        "originCode": "IT",
+        "country": "Իտալիա",
+        "diagnosticSystem": "DEIS / Leonardo Ferrari Telemetry",
+        "models": ["SF90 Stradale", "296 GTB", "812 Superfast", "Purosangue", "Roma", "F8 Tributo"],
+        "specialty": "F1 DCT փոխանցման տուփի ադապտացիա, CCM կարբոն-կերամիկական արգելակների սպասարկում և V8/V12 հիբրիդային համակարգերի ախտորոշում։"
+      },
+      {
+        "id": "lamborghini",
+        "slug": "lamborghini",
+        "name": "Lamborghini",
+        "originCode": "IT",
+        "country": "Իտալիա",
+        "diagnosticSystem": "ODIS Engineering / Lambo LDVI Calibration",
+        "models": ["Revuelto", "Huracán Tecnica", "Urus Performante", "Aventador SVJ", "Temerario"],
+        "specialty": "V10/V12 սպասարկում, LDVI շասսիի կարգավորում, ISR ճարմանդի կալիբրացիա և հետևի ղեկային մեխանիզմի կարգավորում։"
+      },
+      {
+        "id": "bentley",
+        "slug": "bentley",
+        "name": "Bentley",
+        "originCode": "UK",
+        "country": "Միացյալ Թագավորություն",
+        "diagnosticSystem": "ODIS Factory Bentley Suite",
+        "models": ["Continental GT", "Flying Spur", "Bentayga Speed", "Mulliner Batur"],
+        "specialty": "Երկտուրբո W12 և V8 շարժիչների սպասարկում, 48V Bentley Dynamic Ride ակտիվ ստաբիլիզատորների ախտորոշում և հովացման արդիականացում։"
+      },
+      {
+        "id": "aston-martin",
+        "slug": "aston-martin",
+        "name": "Aston Martin",
+        "originCode": "UK",
+        "country": "Միացյալ Թագավորություն",
+        "diagnosticSystem": "AMDS 2.0 Factory Diagnostic",
+        "models": ["DB12", "Vantage", "DBS 770 Ultimate", "DBX707", "Valhalla"],
+        "specialty": "V8/V12 ուժային ագրեգատների սպասարկում, Skyhook ադապտիվ կախոց և փոխանցման տուփի կալիբրացիա։"
+      },
+      {
+        "id": "porsche",
+        "slug": "porsche",
+        "name": "Porsche",
+        "originCode": "DE",
+        "country": "Գերմանիա",
+        "diagnosticSystem": "PIWIS Tester 4 Online",
+        "models": ["911 GT3 RS", "911 Turbo S", "Taycan Turbo GT", "Cayenne Turbo GT", "718 GT4 RS"],
+        "specialty": "PDK-ի սպասարկում, օպոզիտ շարժիչների էնդոսկոպիկ զննում, անկյունների կարգավորում թրեքի համար և PCCB սպասարկում։"
+      },
+      {
+        "id": "mclaren",
+        "slug": "mclaren",
+        "name": "McLaren",
+        "originCode": "UK",
+        "country": "Միացյալ Թագավորություն",
+        "diagnosticSystem": "MDS McLaren Diagnostic System",
+        "models": ["750S", "720S", "Artura", "GT", "765LT"],
+        "specialty": "PCC հիդրավլիկ կախոցի սպասարկում, MonoCage կարբոնային մոնոկոկի հսկում և M840T երկտուրբո շարժիչների սպասարկում։"
+      },
+      {
+        "id": "mercedes-amg",
+        "slug": "mercedes-amg",
+        "name": "Mercedes-AMG & Maybach",
+        "originCode": "DE",
+        "country": "Գերմանիա",
+        "diagnosticSystem": "XENTRY Diagnosis Kit 4",
+        "models": ["AMG GT 63 S", "G 63 AMG", "S 680 Maybach", "SL 63", "AMG One"],
+        "specialty": "Ձեռքով հավաքված AMG V8/V12 շարժիչների սպասարկում, E-Active Body Control կալիբրացիա և Speedshift փոխանցման տուփ։"
+      }
+    ],
+    "services": [
+      {
+        "id": "diagnostics",
+        "slug": "oem-diagnostics",
+        "icon": "Cpu",
+        "title": "Գործարանային OEM ախտորոշում և տելեմետրիա",
+        "summary": "Դիլերական սկանավորում PIWIS 4, DEIS, ODIS, ISPI, XENTRY, բլոկների ծրագրային թարմացում և մխոցների էնդոսկոպիկ զննում։",
+        "deliverables": [
+          "Բոլոր էլեկտրոնային մոդուլների և տվյալների ցանցերի խորը թեստ",
+          "Նախավաճառքային ստուգում՝ վազք, գերպտույտներ և պատմություն",
+          "Բարձրավոլտ և հիբրիդային սխեմաների ախտորոշում"
+        ]
+      },
+      {
+        "id": "powertrain",
+        "slug": "powertrain-service",
+        "icon": "Gauge",
+        "title": "V8 / V10 / V12 շարժիչների և փոխանցման տուփերի սպասարկում",
+        "summary": "Կանոնավոր սպասարկում, PDK, F1 DCT, ISR փոխանցման տուփեր, շղթայի փոխարինում և հովացման համակարգերի վերականգնում։",
+        "deliverables": [
+          "Միայն բնօրինակ OEM սպառվող նյութեր և հաստատված յուղեր",
+          "Ճարմանդի մաշվածքի ճշգրիտ չափում և մեխատրոնիկայի ադապտացիա",
+          "Ներծծման, տուրբոյի և հովացման սխեմաների ճնշումային ստուգում"
+        ]
+      },
+      {
+        "id": "chassis",
+        "slug": "chassis-brakes",
+        "icon": "Disc",
+        "title": "Կախոց, կարբոն-կերամիկա և 3D անկյունների կարգավորում",
+        "summary": "Կարբոն-կերամիկայի մաշվածքի չափում, օդային և հիդրավլիկ կախոցների կալիբրացիա, առանցքների գծով բաշխում (Corner Balance)։",
+        "deliverables": [
+          "Ցածր պրոֆիլի հիդրավլիկ բարձրացուցիչներ՝ առանց սփլիթերի վնասման",
+          "Անիվների բալանսավորում ճանապարհային ծանրաբեռնվածության մոդելավորմամբ (Road-Force)",
+          "Երկրաչափության կարգավորում քաղաքի կամ թրեք օրերի համար"
+        ]
+      },
+      {
+        "id": "electrical",
+        "slug": "electronics-calibration",
+        "icon": "Zap",
+        "title": "Բարդ ավտոէլեկտրոնիկա և ADAS կալիբրացիա",
+        "summary": "Լարերի փաթեթների վերականգնում, կրուիզ ռադարներ, գիշերային տեսողություն, լազերային օպտիկա և 48V/PHEV համակարգեր։",
+        "deliverables": [
+          "Տեսախցիկների և ռադարների լազերային ստենդային կալիբրացիա",
+          "Անվտանգ OEM կոդավորում և բլոկների վերականգնում",
+          "Լիթիում-իոն 12V/48V/HV մարտկոցների սպասարկում"
+        ]
+      }
+    ],
+    "pillars": [
+      {
+        "id": "cleanroom",
+        "icon": "Sparkles",
+        "title": "Ստերիլ ինժեներական միջավայր",
+        "description": "Յուրաքանչյուր բոքս հագեցված է խորացված բարձրացուցիչներով, օդի ֆիլտրման համակարգով և ամբողջ տարվա միկրոկլիմայի ապահովմամբ։"
+      },
+      {
+        "id": "mastery",
+        "icon": "Award",
+        "title": "Հավաստագրված վարպետներ",
+        "description": "Մեր ինժեներները վերապատրաստվել են եվրոպական տեխնիկական կենտրոններում և աշխատում են խստորեն գործարանային տեխնոլոգիական քարտերով։"
+      },
+      {
+        "id": "discretion",
+        "icon": "Lock",
+        "title": "Բացարձակ գաղտնիություն",
+        "description": "Փակ պահպանվող տարածք, սեփականատերերի գաղտնիության պաշտպանություն, 24/7 անվտանգություն և անհատական ընդունում գրանցմամբ։"
+      }
+    ]
+  },
+  "brands": {
+    "eyebrow": "Հավաստագրված պորտֆոլիո",
+    "title": "Մակնիշներ, որոնց հետ աշխատում ենք",
+    "subtitle": "Յուրաքանչյուր ապրանքանիշի համար կիրառում ենք բացառապես տվյալ գործարանի կողմից նախատեսված ախտորոշիչ սարքավորումներ և հատուկ գործիքներ։",
+    "viewAll": "Բոլոր մակնիշները և համակարգերը",
+    "modelsLabel": "Առանցքային մոդելներ",
+    "diagnosticsLabel": "Համակարգ",
+    "filterAll": "Բոլորը"
+  },
+  "services": {
+    "eyebrow": "Տեխնոլոգիական հնարավորություններ",
+    "title": "Պրեմիում սպասարկման ամբողջական ցիկլ",
+    "subtitle": "Տելեմետրիայից և շարժիչի նուրբ կարգավորումից մինչև կախոցի երկրաչափություն և բարձրավոլտ էլեկտրոնիկա։",
+    "viewAll": "Ամբողջ ցանկը",
+    "durationLabel": "Տևողություն",
+    "warrantyLabel": "Երաշխիք",
+    "requestService": "Պատվիրել ծառայությունը"
+  },
+  "about": {
+    "eyebrow": "Ատելյեի փիլիսոփայությունը",
+    "title": "Ստեղծված է այն ավտոմեքենաների համար, որոնք չեն հանդուրժում կոմպրոմիս",
+    "subtitle": "Luxury & Sport Cars Service Armenia-ն Երևանում գործող փակ ինժեներական ակումբ է, որտեղ յուրաքանչյուր մեքենա ստանում է լաբորատոր մաքրություն և անհատական վարպետի հսկողություն։",
+    "cta": "Ծանոթանալ ատելյեին",
+    "processEyebrow": "Աշխատանքի չափանիշ",
+    "processTitle": "Թափանցիկ 4 քայլ՝ ընդունումից մինչև հանձնում",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Կոնսիերժ ընդունում կամ փակ էվակուատոր",
+        "text": "Անհատական մուտք կամ զրոյական անկյամբ փակ ավտոփոխադրում ձեր հասցեից։"
+      },
+      {
+        "num": "02",
+        "title": "OEM տելեմետրիա և էնդոսկոպիկ զննում",
+        "text": "Խորը թվային ստուգում և վիդեո հաշվետվություն՝ մինչ որևէ աշխատանք սկսելը։"
+      },
+      {
+        "num": "03",
+        "title": "Ճշգրիտ ինժեներական միջամտություն",
+        "text": "Գործարանային նյութերով և հավաստագրված գործիքներով իրականացվող աշխատանքներ։"
+      },
+      {
+        "num": "04",
+        "title": "Կալիբրացիա, թեստ և դետեյլինգ հանձնում",
+        "text": "Կրկնակի սկանավորում, ճանապարհային/ստենդային ստուգում և կատարյալ մաքուր հանձնում։"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Անհատական կապ",
+    "title": "Այցելեք մեր փակ տեխնոկենտրոնը Երևանում",
+    "subtitle": "Աշխատում ենք նախնական գրանցմամբ՝ ապահովելով առավելագույն ուշադրություն և ձեր այցի գաղտնիությունը։",
+    "addressLabel": "Տեխնոկենտրոնի հասցե",
+    "phonesLabel": "Հեռախոսահամարներ",
+    "hoursLabel": "Աշխատանքային ժամեր",
+    "quickMessengers": "Արագ կապ մեսենջերներով",
+    "openMap": "Բացել քարտեզում",
+    "directionsBtn": "Ինչպես հասնել",
+    "ratingSource": "Յանդեքս Քարտեզներ",
+    "reviewsSuffix": "կարծիք",
+    "whatsappBtn": "Գրել WhatsApp-ով",
+    "telegramBtn": "Գրել Telegram-ով",
+    "viberBtn": "Գրել Viber-ով",
+    "socialsLabel": "Սոցիալական ցանցեր"
+  },
+  "footer": {
+    "description": "Հայաստանի առաջատար մասնագիտացված տեխնոկենտրոնը լյուքս դասի ավտոմեքենաների և սուպերքարերի սպասարկման համար։",
+    "navigationTitle": "Բաժիններ",
+    "servicesTitle": "Հիմնական ծառայություններ",
+    "contactTitle": "Կապ և տեղեկատվություն",
+    "rights": "Բոլոր իրավունքները պաշտպանված են։",
+    "pwaReady": "Հասանելի է որպես PWA հավելված"
+  },
+  "pwa": {
+    "installTitle": "Տեղադրել LS Service Armenia հավելվածը",
+    "installSubtitle": "Ծանոթացեք մեր ծառայություններին և նորություններին անմիջապես հավելվածից։",
+    "installBtn": "Տեղադրել",
+    "dismissBtn": "Ավելի ուշ",
+    "offlineTitle": "Ինտերնետ կապը բացակայում է",
+    "offlineText": "Դուք գտնվում եք օֆլայն ռեժիմում։ Մեր 24/7 VIP կոնսիերժի համարը հասանելի է նաև առանց ինտերնետի։",
+    "retryBtn": "Թարմացնել էջը"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Էջը չի գտնվել",
+    "notFoundText": "Հարցված էջը տեղափոխվել է կամ գոյություն չունի։ Վերադարձեք գլխավոր էջ կամ կապվեք մեր կոնսիերժի հետ։",
+    "backHome": "Վերադառնալ գլխավոր",
+    "genericTitle": "Տեղի ունեցավ տեխնիկական խափանում",
+    "genericText": "Խնդրում ենք թարմացնել էջը կամ զանգահարել մեր ընդունարան։",
+    "tryAgain": "Փորձել կրկին"
+  }
+}

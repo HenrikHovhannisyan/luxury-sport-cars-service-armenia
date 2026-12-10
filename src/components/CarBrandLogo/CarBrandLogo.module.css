@@ -1,0 +1,20 @@
+.badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--accent-border);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  flex-shrink: 0;
+  transition:
+    transform 0.28s var(--ease-luxury),
+    border-color 0.28s var(--ease-luxury);
+}
+
+.icon {
+  object-fit: contain;
+  padding: 9%;
+}

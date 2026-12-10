@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "homeTitle": "Luxury & Sport Cars Service Armenia | Bespoke Supercar Care in Yerevan",
+    "homeDescription": "Factory-level OEM diagnostics, powertrain service, carbon-ceramic care, and detailing in Yerevan for Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, and Porsche.",
+    "servicesTitle": "Services | Luxury & Sport Cars Service Armenia",
+    "servicesDescription": "Dealer-level OEM diagnostics, V8/V10/V12 service, carbon-ceramic brake care, and high-voltage electronics in Armenia.",
+    "brandsTitle": "Marques We Serve | Luxury & Sport Cars Service Armenia",
+    "brandsDescription": "Dedicated factory diagnostics and specialist engineering for Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, Porsche, McLaren, and Mercedes-AMG.",
+    "aboutTitle": "Our Atelier | Luxury & Sport Cars Service Armenia",
+    "aboutDescription": "Sterile climate-controlled engineering bays, European-trained specialists, and discreet private service in Yerevan, Armenia.",
+    "contactTitle": "Contact & Booking | Luxury & Sport Cars Service Armenia",
+    "contactDescription": "Private appointment booking, 24/7 VIP concierge, location, and direct lines for our Yerevan tech center."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "brands": "Marques",
+    "about": "About Us",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "theme": {
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme",
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "language": {
+    "label": "Language",
+    "am": "Հայ",
+    "ru": "Рус",
+    "en": "Eng"
+  },
+  "hero": {
+    "badge": "Yerevan • Private Supercar Tech Center",
+    "titleTop": "Precision Engineering",
+    "titleGold": "for Extraordinary Machines",
+    "subtitle": "Factory-grade OEM diagnostics, bespoke mechanical care, and discreet concierge service in Armenia for Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, and Porsche.",
+    "primaryCta": "Reserve Private Bay",
+    "secondaryCta": "Explore Services",
+    "conciergeNote": "24/7 Enclosed Towing • OEM Warranty",
+    "scrollHint": "Explore the Atelier"
+  },
+  "catalog": {
+    "metrics": [
+      { "id": "experience", "value": "10+", "label": "Years devoted to supercars" },
+      { "id": "bays", "value": "8", "label": "Enclosed climate-controlled bays" },
+      { "id": "oem", "value": "100%", "label": "Genuine OEM tooling" },
+      { "id": "privacy", "value": "24/7", "label": "Secured private territory" }
+    ],
+    "brands": [
+      {
+        "id": "rolls-royce",
+        "slug": "rolls-royce",
+        "name": "Rolls-Royce",
+        "originCode": "UK",
+        "country": "United Kingdom",
+        "diagnosticSystem": "ISPI Next / ISTA-D Factory Level",
+        "models": ["Phantom VIII", "Ghost", "Cullinan", "Spectre", "Wraith", "Dawn"],
+        "specialty": "Magic Carpet air suspension calibration, V12 servicing, Spectre high-voltage systems, and delicate Starlight cabin care."
+      },
+      {
+        "id": "ferrari",
+        "slug": "ferrari",
+        "name": "Ferrari",
+        "originCode": "IT",
+        "country": "Italy",
+        "diagnosticSystem": "DEIS / Leonardo Ferrari Telemetry",
+        "models": ["SF90 Stradale", "296 GTB", "812 Superfast", "Purosangue", "Roma", "F8 Tributo"],
+        "specialty": "F1 DCT gearbox adaptation, CCM carbon-ceramic brake care, and diagnostics of V8/V12 hybrid powertrains."
+      },
+      {
+        "id": "lamborghini",
+        "slug": "lamborghini",
+        "name": "Lamborghini",
+        "originCode": "IT",
+        "country": "Italy",
+        "diagnosticSystem": "ODIS Engineering / Lambo LDVI Calibration",
+        "models": ["Revuelto", "Huracán Tecnica", "Urus Performante", "Aventador SVJ", "Temerario"],
+        "specialty": "V10/V12 servicing, LDVI chassis tuning, ISR clutch calibration, and rear-steering system setup."
+      },
+      {
+        "id": "bentley",
+        "slug": "bentley",
+        "name": "Bentley",
+        "originCode": "UK",
+        "country": "United Kingdom",
+        "diagnosticSystem": "ODIS Factory Bentley Suite",
+        "models": ["Continental GT", "Flying Spur", "Bentayga Speed", "Mulliner Batur"],
+        "specialty": "Twin-turbo W12 and V8 servicing, 48V Bentley Dynamic Ride anti-roll diagnostics, and cooling upgrades."
+      },
+      {
+        "id": "aston-martin",
+        "slug": "aston-martin",
+        "name": "Aston Martin",
+        "originCode": "UK",
+        "country": "United Kingdom",
+        "diagnosticSystem": "AMDS 2.0 Factory Diagnostic",
+        "models": ["DB12", "Vantage", "DBS 770 Ultimate", "DBX707", "Valhalla"],
+        "specialty": "V8/V12 powertrain servicing, Skyhook adaptive suspension care, and transmission calibration."
+      },
+      {
+        "id": "porsche",
+        "slug": "porsche",
+        "name": "Porsche",
+        "originCode": "DE",
+        "country": "Germany",
+        "diagnosticSystem": "PIWIS Tester 4 Online",
+        "models": ["911 GT3 RS", "911 Turbo S", "Taycan Turbo GT", "Cayenne Turbo GT", "718 GT4 RS"],
+        "specialty": "PDK servicing, flat-six engine borescope inspection, track alignment setup, and PCCB service."
+      },
+      {
+        "id": "mclaren",
+        "slug": "mclaren",
+        "name": "McLaren",
+        "originCode": "UK",
+        "country": "United Kingdom",
+        "diagnosticSystem": "MDS McLaren Diagnostic System",
+        "models": ["750S", "720S", "Artura", "GT", "765LT"],
+        "specialty": "PCC hydraulic suspension servicing, MonoCage carbon monocoque inspection, and M840T twin-turbo engine care."
+      },
+      {
+        "id": "mercedes-amg",
+        "slug": "mercedes-amg",
+        "name": "Mercedes-AMG & Maybach",
+        "originCode": "DE",
+        "country": "Germany",
+        "diagnosticSystem": "XENTRY Diagnosis Kit 4",
+        "models": ["AMG GT 63 S", "G 63 AMG", "S 680 Maybach", "SL 63", "AMG One"],
+        "specialty": "Hand-built AMG V8/V12 engine servicing, E-Active Body Control calibration, and Speedshift transmission work."
+      }
+    ],
+    "services": [
+      {
+        "id": "diagnostics",
+        "slug": "oem-diagnostics",
+        "icon": "Cpu",
+        "title": "Factory OEM Diagnostics & Telemetry",
+        "summary": "Dealer-grade scanning with PIWIS 4, DEIS, ODIS, ISPI, and XENTRY, control-unit software updates, and cylinder borescope inspection.",
+        "deliverables": [
+          "Deep test of every electronic module and data bus",
+          "Pre-purchase verification of mileage, over-revs, and history",
+          "High-voltage and hybrid circuit diagnostics"
+        ]
+      },
+      {
+        "id": "powertrain",
+        "slug": "powertrain-service",
+        "icon": "Gauge",
+        "title": "V8 / V10 / V12 Engine & Transmission Service",
+        "summary": "Scheduled maintenance, PDK, F1 DCT, and ISR gearbox care, timing chain replacement, and cooling system restoration.",
+        "deliverables": [
+          "Genuine OEM consumables and approved fluids only",
+          "Precise clutch wear measurement and mechatronics adaptation",
+          "Intake, boost, and cooling circuit pressure testing"
+        ]
+      },
+      {
+        "id": "chassis",
+        "slug": "chassis-brakes",
+        "icon": "Disc",
+        "title": "Suspension, Carbon-Ceramics & 3D Alignment",
+        "summary": "Carbon-ceramic wear measurement, air and hydraulic suspension calibration, and corner balancing.",
+        "deliverables": [
+          "Low-profile hydraulic lifts with zero splitter risk",
+          "Road-Force load-simulated wheel balancing",
+          "Geometry setup for street or track days"
+        ]
+      },
+      {
+        "id": "electrical",
+        "slug": "electronics-calibration",
+        "icon": "Zap",
+        "title": "Advanced Electronics & ADAS Calibration",
+        "summary": "Wiring harness restoration, cruise radar, night vision, laser optics, and 48V/PHEV system care.",
+        "deliverables": [
+          "Laser-rig camera and radar calibration",
+          "Safe OEM coding and control-unit restoration",
+          "Lithium-ion 12V/48V/HV battery service"
+        ]
+      }
+    ],
+    "pillars": [
+      {
+        "id": "cleanroom",
+        "icon": "Sparkles",
+        "title": "Sterile Engineering Environment",
+        "description": "Every bay features recessed lifts, air filtration, and year-round climate control."
+      },
+      {
+        "id": "mastery",
+        "icon": "Award",
+        "title": "Certified Master Technicians",
+        "description": "Our engineers are trained at European technical centers and work strictly to factory procedures."
+      },
+      {
+        "id": "discretion",
+        "icon": "Lock",
+        "title": "Absolute Discretion",
+        "description": "A gated secured territory, owner confidentiality, 24/7 security, and private appointment-only reception."
+      }
+    ]
+  },
+  "brands": {
+    "eyebrow": "Certified Marque Portfolio",
+    "title": "Marques We Specialist-Service",
+    "subtitle": "Every badge enters our bays with dedicated manufacturer diagnostic suites, calibrated torque tooling, and marque-specific documentation.",
+    "viewAll": "All Marques & Systems",
+    "modelsLabel": "Signature Models",
+    "diagnosticsLabel": "Telemetry",
+    "filterAll": "All Marques"
+  },
+  "services": {
+    "eyebrow": "Engineering Capabilities",
+    "title": "Full-Spectrum Atelier Care",
+    "subtitle": "From deep factory telemetry and powertrain calibration to chassis geometry and high-voltage electronics.",
+    "viewAll": "View All Services",
+    "durationLabel": "Turnaround",
+    "warrantyLabel": "Warranty",
+    "requestService": "Select Service"
+  },
+  "about": {
+    "eyebrow": "Atelier Philosophy",
+    "title": "Built for Vehicles That Accept Zero Compromise",
+    "subtitle": "Luxury & Sport Cars Service Armenia is a gated automotive engineering studio in Yerevan where every supercar receives cleanroom discipline and dedicated senior technician oversight.",
+    "cta": "Inside Our Atelier",
+    "processEyebrow": "Protocol Standard",
+    "processTitle": "Four Transparent Stages from Arrival to Handover",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Private Arrival or Enclosed Transporter",
+        "text": "Discreet gated bay arrival or zero-angle enclosed recovery straight from your residence."
+      },
+      {
+        "num": "02",
+        "title": "OEM Telemetry & Borescope Audit",
+        "text": "Full electronic bus audit and high-definition video documentation prior to any work."
+      },
+      {
+        "num": "03",
+        "title": "Factory-Spec Engineering Execution",
+        "text": "Performed strictly to manufacturer tolerances using genuine OEM parts and fluids."
+      },
+      {
+        "num": "04",
+        "title": "Calibration, Road Audit & White-Glove Handover",
+        "text": "Post-service diagnostic verification, alignment validation, and immaculate presentation."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Direct Concierge",
+    "title": "Visit Our Private Tech Center in Yerevan",
+    "subtitle": "Appointments are scheduled individually to guarantee zero waiting, dedicated bay readiness, and complete discretion.",
+    "addressLabel": "Atelier Location",
+    "phonesLabel": "Phone numbers",
+    "hoursLabel": "Operating Hours",
+    "quickMessengers": "Instant Messenger Concierge",
+    "openMap": "Open in Maps",
+    "directionsBtn": "Get Directions",
+    "ratingSource": "Yandex Maps",
+    "reviewsSuffix": "reviews",
+    "whatsappBtn": "Message on WhatsApp",
+    "telegramBtn": "Message on Telegram",
+    "viberBtn": "Message on Viber",
+    "socialsLabel": "Social Networks"
+  },
+  "footer": {
+    "description": "Armenia's premier private engineering atelier dedicated to the diagnostics, maintenance, and preservation of supercars and luxury automobiles.",
+    "navigationTitle": "Navigation",
+    "servicesTitle": "Core Disciplines",
+    "contactTitle": "Concierge & Location",
+    "rights": "All rights reserved.",
+    "pwaReady": "Installable Progressive Web App"
+  },
+  "pwa": {
+    "installTitle": "Install LS Service Armenia",
+    "installSubtitle": "Learn about our services and latest news right from the app.",
+    "installBtn": "Install App",
+    "dismissBtn": "Not Now",
+    "offlineTitle": "You Are Currently Offline",
+    "offlineText": "Network connection is unavailable, yet our 24/7 VIP concierge telephone line remains ready for immediate assistance.",
+    "retryBtn": "Retry Connection"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Page Not Found",
+    "notFoundText": "The requested page has moved or does not exist. Return to the main atelier page or contact our concierge.",
+    "backHome": "Return Home",
+    "genericTitle": "Technical Interruption",
+    "genericText": "Please reload the page or reach out directly to our service reception.",
+    "tryAgain": "Try Again"
+  }
+}

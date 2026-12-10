@@ -1,0 +1,75 @@
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}
+
+.center {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.copy {
+  max-width: 720px;
+}
+
+.center .copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eyebrowRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.accentBar {
+  width: 28px;
+  height: 2px;
+  background: var(--gold-gradient);
+  border-radius: 2px;
+}
+
+.eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.title {
+  font-family: var(--font-display-stack);
+  font-size: clamp(1.9rem, 3.5vw, 2.9rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.titleHero {
+  font-family: var(--font-display-stack);
+  font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: clamp(0.96rem, 1.2vw, 1.08rem);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.action {
+  flex-shrink: 0;
+}

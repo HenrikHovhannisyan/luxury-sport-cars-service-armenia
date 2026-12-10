@@ -1,0 +1,73 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  user-select: none;
+}
+
+.emblem {
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgba(212, 175, 55, 0.2));
+  transition: transform 0.3s var(--ease-luxury);
+}
+
+.root:hover .emblem {
+  transform: translateY(-1px) scale(1.03);
+}
+
+.sm .emblem {
+  width: 34px;
+  height: 38px;
+}
+
+.md .emblem {
+  width: 42px;
+  height: 46px;
+}
+
+.lg .emblem {
+  width: 54px;
+  height: 60px;
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.primaryTitle {
+  font-family: var(--font-display-stack);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.secondaryTitle {
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.lg .primaryTitle {
+  font-size: 1.25rem;
+}
+
+.lg .secondaryTitle {
+  font-size: 0.74rem;
+}
+
+@media (max-width: 480px) {
+  .primaryTitle {
+    font-size: 0.94rem;
+  }
+
+  .secondaryTitle {
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+  }
+}

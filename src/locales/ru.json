@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "homeTitle": "Luxury & Sport Cars Service Armenia | Элитный автосервис в Ереване",
+    "homeDescription": "Специализированное обслуживание, заводская OEM-диагностика и детейлинг суперкаров и люкс-авто в Армении: Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, Porsche.",
+    "servicesTitle": "Услуги | Luxury & Sport Cars Service Armenia",
+    "servicesDescription": "Заводская OEM-диагностика, сервис V8/V10/V12, карбон-керамические тормоза и сложная автоэлектроника в Армении.",
+    "brandsTitle": "Обслуживаемые марки | Luxury & Sport Cars Service Armenia",
+    "brandsDescription": "Дилерский уровень сервиса для Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin, Porsche, McLaren и Mercedes-AMG в Ереване.",
+    "aboutTitle": "Об ателье | Luxury & Sport Cars Service Armenia",
+    "aboutDescription": "Инженерная культура, стерильные климат-боксы и сертифицированные в Европе мастера в Ереване.",
+    "contactTitle": "Контакты и запись | Luxury & Sport Cars Service Armenia",
+    "contactDescription": "Приватная запись, VIP-консьерж, адрес техноцентра и круглосуточная поддержка в Ереване."
+  },
+  "nav": {
+    "home": "Главная",
+    "services": "Услуги",
+    "brands": "Марки",
+    "about": "О нас",
+    "contact": "Контакты",
+    "openMenu": "Открыть меню",
+    "closeMenu": "Закрыть меню"
+  },
+  "theme": {
+    "switchToLight": "Включить светлую тему",
+    "switchToDark": "Включить тёмную тему",
+    "dark": "Тёмная",
+    "light": "Светлая"
+  },
+  "language": {
+    "label": "Язык",
+    "am": "Հայ",
+    "ru": "Рус",
+    "en": "Eng"
+  },
+  "hero": {
+    "badge": "Ереван • Закрытый техноцентр суперкаров",
+    "titleTop": "Инженерное совершенство",
+    "titleGold": "для легендарных автомобилей",
+    "subtitle": "Заводская OEM-диагностика, регламентный сервис и сложный ремонт Rolls-Royce, Ferrari, Lamborghini, Bentley, Aston Martin и Porsche с полным консьерж-сопровождением в Армении.",
+    "primaryCta": "Записаться на сервис",
+    "secondaryCta": "Смотреть услуги",
+    "conciergeNote": "Крытый эвакуатор 24/7 • Заводская гарантия",
+    "scrollHint": "Изучить ателье"
+  },
+  "catalog": {
+    "metrics": [
+      { "id": "experience", "value": "10+", "label": "Лет работы со спорткарами" },
+      { "id": "bays", "value": "8", "label": "Закрытых климат-боксов" },
+      { "id": "oem", "value": "100%", "label": "Оригинальное OEM-оборудование" },
+      { "id": "privacy", "value": "24/7", "label": "Охраняемая территория" }
+    ],
+    "brands": [
+      {
+        "id": "rolls-royce",
+        "slug": "rolls-royce",
+        "name": "Rolls-Royce",
+        "originCode": "UK",
+        "country": "Великобритания",
+        "diagnosticSystem": "ISPI Next / ISTA-D Factory Level",
+        "models": ["Phantom VIII", "Ghost", "Cullinan", "Spectre", "Wraith", "Dawn"],
+        "specialty": "Калибровка пневмоподвески Magic Carpet, обслуживание V12, высоковольтные системы Spectre и деликатная работа со Starlight-салоном."
+      },
+      {
+        "id": "ferrari",
+        "slug": "ferrari",
+        "name": "Ferrari",
+        "originCode": "IT",
+        "country": "Италия",
+        "diagnosticSystem": "DEIS / Leonardo Ferrari Telemetry",
+        "models": ["SF90 Stradale", "296 GTB", "812 Superfast", "Purosangue", "Roma", "F8 Tributo"],
+        "specialty": "Адаптация КПП F1 DCT, обслуживание карбон-керамических тормозов CCM и диагностика гибридных установок V8/V12."
+      },
+      {
+        "id": "lamborghini",
+        "slug": "lamborghini",
+        "name": "Lamborghini",
+        "originCode": "IT",
+        "country": "Италия",
+        "diagnosticSystem": "ODIS Engineering / Lambo LDVI Calibration",
+        "models": ["Revuelto", "Huracán Tecnica", "Urus Performante", "Aventador SVJ", "Temerario"],
+        "specialty": "Обслуживание V10/V12, настройка шасси LDVI, калибровка сцепления ISR и заднего подруливающего механизма."
+      },
+      {
+        "id": "bentley",
+        "slug": "bentley",
+        "name": "Bentley",
+        "originCode": "UK",
+        "country": "Великобритания",
+        "diagnosticSystem": "ODIS Factory Bentley Suite",
+        "models": ["Continental GT", "Flying Spur", "Bentayga Speed", "Mulliner Batur"],
+        "specialty": "Сервис битурбо W12 и V8, диагностика 48V активных стабилизаторов Bentley Dynamic Ride и модернизация охлаждения."
+      },
+      {
+        "id": "aston-martin",
+        "slug": "aston-martin",
+        "name": "Aston Martin",
+        "originCode": "UK",
+        "country": "Великобритания",
+        "diagnosticSystem": "AMDS 2.0 Factory Diagnostic",
+        "models": ["DB12", "Vantage", "DBS 770 Ultimate", "DBX707", "Valhalla"],
+        "specialty": "Обслуживание силовых агрегатов V8/V12, адаптивной подвески Skyhook и калибровка трансмиссии."
+      },
+      {
+        "id": "porsche",
+        "slug": "porsche",
+        "name": "Porsche",
+        "originCode": "DE",
+        "country": "Германия",
+        "diagnosticSystem": "PIWIS Tester 4 Online",
+        "models": ["911 GT3 RS", "911 Turbo S", "Taycan Turbo GT", "Cayenne Turbo GT", "718 GT4 RS"],
+        "specialty": "Обслуживание PDK, эндоскопия оппозитных моторов, настройка углов развала-схождения для трека и сервис PCCB."
+      },
+      {
+        "id": "mclaren",
+        "slug": "mclaren",
+        "name": "McLaren",
+        "originCode": "UK",
+        "country": "Великобритания",
+        "diagnosticSystem": "MDS McLaren Diagnostic System",
+        "models": ["750S", "720S", "Artura", "GT", "765LT"],
+        "specialty": "Обслуживание гидравлической подвески PCC, контроль карбонового монокока MonoCage и битурбо-моторов M840T."
+      },
+      {
+        "id": "mercedes-amg",
+        "slug": "mercedes-amg",
+        "name": "Mercedes-AMG & Maybach",
+        "originCode": "DE",
+        "country": "Германия",
+        "diagnosticSystem": "XENTRY Diagnosis Kit 4",
+        "models": ["AMG GT 63 S", "G 63 AMG", "S 680 Maybach", "SL 63", "AMG One"],
+        "specialty": "Сервис двигателей ручной сборки AMG V8/V12, калибровка E-Active Body Control и трансмиссии Speedshift."
+      }
+    ],
+    "services": [
+      {
+        "id": "diagnostics",
+        "slug": "oem-diagnostics",
+        "icon": "Cpu",
+        "title": "Заводская OEM-диагностика и телеметрия",
+        "summary": "Дилерское сканирование PIWIS 4, DEIS, ODIS, ISPI, XENTRY, обновление ПО блоков и видеоэндоскопия цилиндров.",
+        "deliverables": [
+          "Глубокий тест всех электронных модулей и шин данных",
+          "Предпокупочная верификация пробега, перекрутов и истории",
+          "Диагностика высоковольтных и гибридных контуров"
+        ]
+      },
+      {
+        "id": "powertrain",
+        "slug": "powertrain-service",
+        "icon": "Gauge",
+        "title": "Сервис двигателей V8 / V10 / V12 и трансмиссий",
+        "summary": "Регламентное ТО, обслуживание коробок PDK, F1 DCT, ISR, замена цепей ГРМ и восстановление систем охлаждения.",
+        "deliverables": [
+          "Только оригинальные OEM-расходники и допущенные масла",
+          "Точный замер износа сцепления и адаптация мехатроники",
+          "Опрессовка впуска, наддува и контуров охлаждения"
+        ]
+      },
+      {
+        "id": "chassis",
+        "slug": "chassis-brakes",
+        "icon": "Disc",
+        "title": "Подвеска, карбон-керамика и 3D сход-развал",
+        "summary": "Замер износа карбон-керамики, калибровка пневмо- и гидроподвески, развесовка по осям (Corner Balance).",
+        "deliverables": [
+          "Низкопрофильные гидравлические подъёмники без риска для сплиттера",
+          "Балансировка с имитацией нагрузки дороги (Road-Force)",
+          "Настройка геометрии для города или трек-дней"
+        ]
+      },
+      {
+        "id": "electrical",
+        "slug": "electronics-calibration",
+        "icon": "Zap",
+        "title": "Сложная автоэлектроника и калибровка ADAS",
+        "summary": "Восстановление жгутов, радаров круиз-контроля, ночного видения, лазерной оптики и 48V/PHEV-систем.",
+        "deliverables": [
+          "Лазерная стендовая калибровка камер и радаров",
+          "Безопасное OEM-кодирование и восстановление блоков",
+          "Сервис литий-ионных 12V/48V/HV батарей"
+        ]
+      }
+    ],
+    "pillars": [
+      {
+        "id": "cleanroom",
+        "icon": "Sparkles",
+        "title": "Стерильная инженерная среда",
+        "description": "Каждый бокс оснащён заглублёнными подъёмниками, системой фильтрации воздуха и поддержанием микроклимата круглый год."
+      },
+      {
+        "id": "mastery",
+        "icon": "Award",
+        "title": "Сертифицированные мастера",
+        "description": "Наши инженеры прошли подготовку в европейских технических центрах и работают строго по заводским технологическим картам."
+      },
+      {
+        "id": "discretion",
+        "icon": "Lock",
+        "title": "Абсолютная приватность",
+        "description": "Закрытая охраняемая территория, защита конфиденциальности владельцев, охрана 24/7 и индивидуальный приём по записи."
+      }
+    ]
+  },
+  "brands": {
+    "eyebrow": "Сертифицированный портфель",
+    "title": "Марки, с которыми мы работаем",
+    "subtitle": "Для каждого бренда используется исключительно оригинальное дилерское диагностическое ПО, заводские мануалы и специнструмент.",
+    "viewAll": "Все марки и системы",
+    "modelsLabel": "Ключевые модели",
+    "diagnosticsLabel": "Система",
+    "filterAll": "Все марки"
+  },
+  "services": {
+    "eyebrow": "Технологические возможности",
+    "title": "Полный цикл премиального сервиса",
+    "subtitle": "От компьютерной телеметрии и тонкой настройки силовых агрегатов до калибровки шасси и сложной электроники.",
+    "viewAll": "Все услуги",
+    "durationLabel": "Срок",
+    "warrantyLabel": "Гарантия",
+    "requestService": "Выбрать услугу"
+  },
+  "about": {
+    "eyebrow": "Философия ателье",
+    "title": "Создано для автомобилей, не терпящих компромиссов",
+    "subtitle": "Luxury & Sport Cars Service Armenia — закрытый инженерный техноцентр в Ереване, где каждый автомобиль обслуживается в условиях стерильного бокса под личным контролем ведущего мастера.",
+    "cta": "Подробнее об ателье",
+    "processEyebrow": "Стандарт работы",
+    "processTitle": "Прозрачные 4 этапа от приёмки до выдачи",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Приватная приёмка или крытый автовоз",
+        "text": "Индивидуальный заезд в техноцентр или подача закрытого эвакуатора с нулевым углом заезда."
+      },
+      {
+        "num": "02",
+        "title": "OEM-телеметрия и видеоэндоскопия",
+        "text": "Глубокая цифровая диагностика и подробный фото/видео-отчёт до начала любых работ."
+      },
+      {
+        "num": "03",
+        "title": "Прецизионное инженерное исполнение",
+        "text": "Работы выполняются по дилерским регламентам с оригинальными комплектующими и моментами затяжки."
+      },
+      {
+        "num": "04",
+        "title": "Калибровка, тест и выдача класса люкс",
+        "text": "Контрольное сканирование, стендовая проверка и выдача идеально подготовленного автомобиля."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Персональная связь",
+    "title": "Посетите наш закрытый техноцентр в Ереване",
+    "subtitle": "Мы принимаем автомобили по предварительной записи, гарантируя отсутствие очередей и полную конфиденциальность.",
+    "addressLabel": "Адрес техноцентра",
+    "phonesLabel": "Номера телефонов",
+    "hoursLabel": "График работы",
+    "quickMessengers": "Быстрая связь в мессенджерах",
+    "openMap": "Открыть на карте",
+    "directionsBtn": "Как добраться",
+    "ratingSource": "Яндекс.Карты",
+    "reviewsSuffix": "отзывов",
+    "whatsappBtn": "Написать в WhatsApp",
+    "telegramBtn": "Написать в Telegram",
+    "viberBtn": "Написать в Viber",
+    "socialsLabel": "Социальные сети"
+  },
+  "footer": {
+    "description": "Ведущий специализированный техноцентр Армении по диагностике, ремонту и бережному хранению суперкаров и автомобилей класса люкс.",
+    "navigationTitle": "Навигация",
+    "servicesTitle": "Ключевые услуги",
+    "contactTitle": "Контакты",
+    "rights": "Все права защищены.",
+    "pwaReady": "Устанавливается как PWA-приложение"
+  },
+  "pwa": {
+    "installTitle": "Установить приложение LS Service Armenia",
+    "installSubtitle": "Узнайте о наших услугах и новостях прямо из приложения.",
+    "installBtn": "Установить",
+    "dismissBtn": "Позже",
+    "offlineTitle": "Нет подключения к интернету",
+    "offlineText": "Вы работаете в офлайн-режиме. Круглосуточная линия VIP-консьержа доступна для звонка даже без сети.",
+    "retryBtn": "Обновить страницу"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Страница не найдена",
+    "notFoundText": "Запрашиваемая страница перемещена или не существует. Вернитесь на главную или свяжитесь с нашим консьержем.",
+    "backHome": "На главную",
+    "genericTitle": "Произошла техническая ошибка",
+    "genericText": "Пожалуйста, обновите страницу или свяжитесь с приёмкой по телефону.",
+    "tryAgain": "Повторить"
+  }
+}

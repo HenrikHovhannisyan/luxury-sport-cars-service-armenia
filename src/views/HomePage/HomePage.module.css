@@ -1,0 +1,59 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.conciergeBanner {
+  padding-bottom: var(--section-pad-y);
+  background: var(--bg-primary);
+}
+
+.bannerCard {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(2rem, 4vw, 3.25rem);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top right, rgba(212, 175, 55, 0.14), transparent 55%),
+    var(--bg-surface);
+  border: 1px solid var(--accent-border);
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+.bannerCopy {
+  max-width: 580px;
+}
+
+.bannerEyebrow {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  margin-bottom: 0.7rem;
+}
+
+.bannerTitle {
+  font-family: var(--font-display-stack);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.bannerText {
+  margin-top: 0.85rem;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.bannerActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
