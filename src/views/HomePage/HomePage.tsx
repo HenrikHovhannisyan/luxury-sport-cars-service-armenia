@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { MessageCircle, Phone } from 'lucide-react';
+import { MessageCircle, MessageSquare, Phone, Send } from 'lucide-react';
 import { Hero } from '@/components/Hero/Hero';
 import { BrandShowcase } from '@/components/BrandShowcase/BrandShowcase';
 import { ServicesSection } from '@/components/ServicesSection/ServicesSection';
@@ -16,6 +16,8 @@ export function HomePage() {
   const { t } = useTranslation();
   const conciergePhone = companyData.phones[1] ?? companyData.phones[0];
   const whatsapp = companyData.socials.find((social) => social.id === 'whatsapp');
+  const telegram = companyData.socials.find((social) => social.id === 'telegram');
+  const viber = companyData.socials.find((social) => social.id === 'viber');
 
   return (
     <div className={styles.page}>
@@ -42,6 +44,26 @@ export function HomePage() {
               >
                 <MessageCircle size={18} aria-hidden="true" />
                 <span>{t('contact.whatsappBtn')}</span>
+              </ActionButton>
+
+              <ActionButton
+                variant="outline"
+                size="lg"
+                href={viber?.url ?? '#'}
+                external
+              >
+                <MessageSquare size={18} aria-hidden="true" />
+                <span>{t('contact.viberBtn')}</span>
+              </ActionButton>
+
+              <ActionButton
+                variant="outline"
+                size="lg"
+                href={telegram?.url ?? '#'}
+                external
+              >
+                <Send size={18} aria-hidden="true" />
+                <span>{t('contact.telegramBtn')}</span>
               </ActionButton>
 
               {conciergePhone && (

@@ -4,8 +4,11 @@
 }
 
 .conciergeBanner {
-  padding-bottom: var(--section-pad-y);
-  background: var(--bg-primary);
+  padding-block: var(--section-pad-y);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: var(--transition-theme);
 }
 
 .bannerCard {
